@@ -6,7 +6,7 @@
     <div class="cs-container">
         <div class="cs-content">
             <span class="cs-topper">Tips Welcome!</span>
-            <h2 class="cs-title">Tips and Payments Accepted Via Venmo</h2>
+            <h2 class="cs-title">Tips & Payments Accepted Via Venmo</h2>
             <!-- <p class="cs-text">
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quis at sit pellentesque molestie.  Diam, adipiscing ultrices eu turpis gravida.
             </p> -->
@@ -65,7 +65,9 @@
 
         .cs-title {
             color: var(--primary);
-            font-size: clamp(1.5rem, 3vw, 2rem);
+            font-family: Allura, sans-serif;
+            padding-top: 1rem;
+            font-size: clamp(2.5rem, 4vw, 4rem);
             font-weight: 400;
             text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3)
         }
@@ -218,6 +220,10 @@
 
 /* Media query for larger screens */
 @media only screen and (min-width: 48rem) {
+    #cta-51 .cs-title {
+        max-width: 100%;
+    }
+
     .cs-venmo-qr {
         width: 300px;
         height: 300px;
